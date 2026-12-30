@@ -1,0 +1,14 @@
+numpy
+opencv-python
+scikit-learn
+matplotlib
+joblib
+imutils
+streamlit
+tensorflow
+scikit-image
+fastapi
+uvicorn
+python-multipart
+requests
+mlflow

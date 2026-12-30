@@ -1,0 +1,67 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data
+/data/processed/      # ignore only processed images
+!/data/msu_mfsd/      # track raw dataset
+/data/Detectedface/   # ignore new dataset
+/data/CelebA_Spoof/
+/notebooks/validation_results_celeba/
+
+# Models (ignore weights/checkpoints)
+/models/weights/
+/models/checkpoints/
+*.pt
+*.pth
+*.h5
+*.ckpt
+
+# Raw media and archives
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# Environment / secrets
+.env
+.env.*
+credentials.json
+secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Misc
+*.pyc
+*~
+*.swp
+*.bak
+*.tmp
+/data/Detectedface/   
+/eval_and_track/datasets/
+/mlartifacts
